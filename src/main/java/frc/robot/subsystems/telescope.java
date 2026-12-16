@@ -5,14 +5,39 @@
 package frc.robot.subsystems;
 
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
+import com.revrobotics.spark.SparkMax;
+import com.revrobotics.spark.config.SparkMaxConfig;
+import com.revrobotics.spark.SparkLowLevel.MotorType;
+
 
 
 public class telescope extends SubsystemBase {
-  /** Creates a new telescope. */
-  public telescope(
-    double telescopeRotation = 0.0;
-) {}
+  private static final int TELESCOPE_MOTOR_ID = 0;
+    /** Creates a new telescope. */
+  
+    private double telescopeRotatingArmThing;
+    //yoooo aight so this is the variable
+  
+    public telescope() {
+      telescopeRotatingArmThing = 1.0; // place holder nombres, amigo
+  
+      SparkMax telescopeRotationMotor = new SparkMax(TELESCOPE_MOTOR_ID, MotorType.kBrushless);
+      SparkMaxConfig config = new SparkMaxConfig();
+      config.voltageCompensation(TELESCOPE_MOTOR_ID);
+      
+  }
 
+  public void setTelescopeRotatingArmthing(double newTelescopeRotatingArmthing){
+    telescopeRotationMotor.set(newTelescopeRotatingArmthing);
+    
+  }
+  public double getTelescopeRotatingArmthing(){
+    return telescopeRotatingArmThing;
+  }
+
+
+
+  
   @Override
   public void periodic() {
     // This method will be called once per scheduler run
