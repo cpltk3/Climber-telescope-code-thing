@@ -4,7 +4,7 @@ public enum telescopeRotationMotor {
     ;
 
     static void set(double newTelescopeRotatingArmthing) {
-        // TODO Auto-generated method stub
+        // todoh blah blah blah bleeh bleeh bleeh bloop bloop bloop
         throw new UnsupportedOperationException("Unimplemented method 'set'");
     }
 

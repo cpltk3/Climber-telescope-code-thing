@@ -23,7 +23,7 @@ public class Shooter extends SubsystemBase {
     * @return the command to snap the pivot
     */
   public Command Snap(double theta) {
-    return Commands.startEnd(() -> setPivotSpeed(0.5), () -> stopPivot()).until((theta) -> checkTheta(theta))
+    return Commands.startEnd(() -> setPivotSpeed(0.5), () -> stopPivot()).until((theta) -> checkTheta(theta));
   }
    /**
     * this command lowers
